@@ -1,0 +1,41 @@
+# Build outputs & intermediate object files
+build/
+dist/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.apk
+*.idsig
+*.dex
+*.class
+
+# Private Android signing keystores (auto-generated locally by build scripts)
+*.jks
+*.keystore
+
+# Upstream third-party SDL2 source (fetched via tools/setup_sdl2.ps1 or .sh)
+third_party/
+
+# Copyrighted Midtown Madness 2 game data (user must supply their own legal PC copy)
+*.ar
+*.icd
+*.tex
+*.wav
+*.avi
+*.sgt
+*.sty
+*.dls
+badvideo.txt
+gfxconf.dat
+players/
+
+# Python caches & temporary recordings/screenshots
+__pycache__/
+*.pyc
+*.pyo
+*.mp4
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,2 @@
+# Python dependencies for the static x86 -> C++20 lifter (tools/lift_mm2.py & tools/analyze_cfg.py)
+iced-x86>=1.21.0
